@@ -1,6 +1,8 @@
 import React from 'react'
 import Logo from "../assets/vite.svg"
-const NavBar = () => {
+
+
+const NavBar = ({ product, setProduct }) => {
     
     return (
         <>
@@ -12,7 +14,7 @@ const NavBar = () => {
                         </div>
                         <ul className='flex gap-10 '>
                             <li className='hover:text-black transition-all ease-linear duration-300'>Home</li>
-                            <li className='hover:text-black transition-all ease-linear duration-300'>Products</li>
+                            <a href="#"  onClick={() => setProduct(!product)}  ><li className='hover:text-black transition-all ease-linear duration-300'>Products</li></a>
                             <li className='hover:text-black transition-all ease-linear duration-300'>About</li>
                             <li className='hover:text-black transition-all ease-linear duration-300'>Contact</li>
                         </ul>
